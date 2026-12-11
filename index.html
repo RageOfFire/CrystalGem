@@ -2,37 +2,55 @@
 <html lang="en">
 
 <head>
-  <!-- Something else -->
   <meta charset="UTF-8" />
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primary Meta Tags -->
-  <title>CrystalGem</title>
-  <meta name="title" content="CrystalGem" />
+  <title>CrystalGem - Game Nhập Vai Offline Miễn Phí | Android & PC</title>
+  <meta name="title" content="CrystalGem - Game Nhập Vai Offline Miễn Phí | Android & PC" />
   <meta name="theme-color" content="#ff9933" />
-  <meta name="description"
-    content="CrystalGem là 1 game nhập vai cực hay và hoàn toàn miễn phí, cơ chế game là dạng cày cuốc offline, game được phát triển trên 3 nền tảng Window/Android và đặc biệt nhất là chơi trực tuyến ngay trên website" />
+  <meta name="description" content="CrystalGem là game nhập vai (RPG) offline miễn phí cho Android và Windows, chơi được cả trên trình duyệt. Chiến đấu, khám phá, nâng cấp nhân vật. Tải ngay!" />
+  <link rel="canonical" href="https://www.crystalgem.net/" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="http://www.crystalgem.net" />
-  <meta property="og:title" content="CrystalGem" />
-  <meta property="og:description"
-    content="CrystalGem là 1 game nhập vai cực hay và hoàn toàn miễn phí, cơ chế game là dạng cày cuốc offline, game được phát triển trên 3 nền tảng Window/Android và đặc biệt nhất là chơi trực tuyến ngay trên website" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/RageOfFire/CrystalGem/main/img/background.png" />
+  <meta property="og:url" content="https://www.crystalgem.net/" />
+  <meta property="og:title" content="CrystalGem - Game Nhập Vai Offline Miễn Phí | Android & PC" />
+  <meta property="og:description" content="CrystalGem là game nhập vai (RPG) offline miễn phí cho Android và Windows, chơi được cả trên trình duyệt. Chiến đấu, khám phá, nâng cấp nhân vật. Tải ngay!" />
+  <meta property="og:image" content="https://www.crystalgem.net/img/background.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
 
   <!-- Twitter -->
-  <meta property="twitter:card" content="summary_large_image" />
-  <meta property="twitter:url" content="http://www.crystalgem.net" />
-  <meta property="twitter:title" content="CrystalGem" />
-  <meta property="twitter:description"
-    content="CrystalGem là 1 game nhập vai cực hay và hoàn toàn miễn phí, cơ chế game là dạng cày cuốc offline, game được phát triển trên 3 nền tảng Window/Android và đặc biệt nhất là chơi trực tuyến ngay trên website" />
-  <meta property="twitter:image"
-    content="https://raw.githubusercontent.com/RageOfFire/CrystalGem/main/img/background.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.crystalgem.net/" />
+  <meta name="twitter:title" content="CrystalGem - Game Nhập Vai Offline Miễn Phí | Android & PC" />
+  <meta name="twitter:description" content="CrystalGem là game nhập vai (RPG) offline miễn phí cho Android và Windows, chơi được cả trên trình duyệt. Chiến đấu, khám phá, nâng cấp nhân vật. Tải ngay!" />
+  <meta name="twitter:image" content="https://www.crystalgem.net/img/background.png" />
+
+  <script type="application/ld+json">
+  
+  
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "CrystalGem",
+    "description": "CrystalGem là game nhập vai (RPG) offline miễn phí cho Android và Windows, chơi được cả trên trình duyệt.",
+    "genre": ["RPG", "Adventure"],
+    "gamePlatform": ["Windows", "Android", "Web browser"],
+    "inLanguage": "vi,en",
+    "url": "https://www.crystalgem.net/",
+    "image": "https://www.crystalgem.net/img/background.png",
+    "author": { "@type": "Person", "name": "RageOfFire" },
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "VND" }
+  }
+  </script>
 
   <!-- Icon -->
   <link rel="shortcut icon" href="./img/favicon.ico" type="image/x-icon" />
+
+  <meta http-equiv="content-language" content="vi" />
 
   <!-- Font -->
   <link href="https://fonts.googleapis.com/css?family=PT+Sans" rel="stylesheet" />
@@ -99,7 +117,7 @@
     <div class="collapse navbar-collapse" id="navbarcrystalgem">
       <ul class="navbar-nav mr-auto">
         <li class="nav-item mr-3">
-          <a href="javascript: void(0);" onclick="goto('about')">Thông tin</a>
+              <a href="javascript: void(0);" onclick="goto('about')">Thông tin</a>
         </li>
         <li class="nav-item mr-3">
           <a href="javascript: void(0);" onclick="goto('download')">Tải game</a>
@@ -107,7 +125,7 @@
         <li class="nav-item dropdown mr-3">
           <a class="dropdown-toggle" href="javascript: void(0);" id="navbarupdate" data-toggle="dropdown"
             aria-haspopup="true" aria-expanded="false">
-            Cập nhật
+             <span>Cập nhật</span>
           </a>
           <div class="dropdown-menu bg-dark" aria-labelledby="navbarupdate" id="navbar-update"></div>
         </li>
@@ -116,15 +134,10 @@
         <li class="nav-item dropdown mr-3">
           <a class="dropdown-toggle" href="javascript: void(0);" id="navbaronline" data-toggle="dropdown"
             aria-haspopup="true" aria-expanded="false">
-            <i class="fas fa-gamepad"></i> Chơi trực tuyến
+             <i class="fas fa-gamepad"></i> <span>Chơi trực tuyến</span>
           </a>
           <div class="dropdown-menu bg-dark" aria-labelledby="navbaronline">
-            <a class="dropdown-item bg-dark text-warning" href="https://rageoffire.itch.io/crystalgem"
-              target="_blank">CrystalGem</a>
-            <a class="dropdown-item bg-dark text-warning" href="https://rageoffire.itch.io/crystalgem-2"
-              target="_blank">CrystalGem 2</a>
-            <a class="dropdown-item bg-dark text-warning" href="https://rageoffire.itch.io/crystal-gem-world"
-              target="_blank">CrystalGem World</a>
+
           </div>
         </li>
       </ul>
@@ -134,21 +147,18 @@
 
   <!-- Header (Banner) -->
   <header id="head" class="parallax lazyload">
-    <h1 class="mt-3 mb-3">
-      <div class="animate__animated animate__flash">
-        Crystal<i class="far fa-gem"></i>Gem
-      </div>
-    </h1>
+    <h1>CrystalGem — Game Nhập Vai Offline Miễn Phí</h1>
   </header>
   <!-- End Header -->
 
   <!-- About Section -->
   <section id="about" class="lazyload">
-    <h1 class="wow animate__animated animate__bounceInDown">Thông tin</h1>
+    <h2 class="wow animate__animated animate__bounceInDown">Thông tin</h2>
     <hr class="wow animate__animated animate__bounceInDown" />
     <!-- First row of features -->
     <div class="ratio ratio-16x9 mt-5 wow animate__animated animate__bounceInDown">
       <iframe width="560" height="315" src="https://www.youtube.com/embed/QImQmzvURxA" title="YouTube video player"
+        loading="lazy"
         frameborder="0"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
         allowfullscreen></iframe>
@@ -170,11 +180,37 @@
     <!-- End first row -->
   </section>
   <!-- End about section -->
+
+  <!-- Games Section -->
+  <section id="games" class="lazyload">
+    <h2 class="wow animate__animated animate__bounceInDown">CrystalGem Vahalla & CrystalGem World</h2>
+    <hr class="wow animate__animated animate__bounceInDown" />
+
+    <div class="row">
+      <div class="col-md-6">
+             <h3>CrystalGem Vahalla — Phần tiếp theo của CrystalGem</h3>
+        <p>CrystalGem Vahalla (trước đây là <em>CrystalGem 2</em>) là game Action RPG chơi đơn, tiếp nối câu chuyện của CrystalGem. Game đang trong giai đoạn phát triển và được cập nhật thường xuyên.</p>
+
+        <p><a href="https://rageoffire.itch.io/crystalgem-vahalla" target="_blank" rel="noopener">Tải hoặc chơi trên trình duyệt (itch.io)</a></p>
+
+        <img class="res-img" src="./img/banner2.png" loading="lazy" alt="Ảnh minh hoạ CrystalGem" />
+      </div>
+
+      <div class="col-md-6">
+         <h3>CrystalGem World — MMORPG chơi trên trình duyệt</h3>
+        <p>CrystalGem World là game MMORPG chơi trên trình duyệt, pha trộn thế giới thực và thế giới phép thuật. Bạn tạo tài khoản, chọn nhân vật và chơi cùng những người chơi khác.</p>
+        <p><a href="https://play.crystalgem.net/portal" target="_blank" rel="noopener">Chơi CrystalGem World</a></p>
+        <img class="res-img" src="./img/banner3.png" loading="lazy" alt="Ảnh minh hoạ CrystalGem" />
+      </div>
+    </div>
+  </section>
+  <!-- End Games Section -->
+
   <!-- Banner 1 -->
   <section id="banner" class="parallax lazyload">
     <div class="container">
       <div class="embed-responsive embed-responsive-16by9">
-        <iframe src="https://discord.com/widget?id=752171524919918672&theme=dark" allowtransparency="true"
+        <iframe src="https://discord.com/widget?id=752171524919918672&theme=dark" loading="lazy" allowtransparency="true"
           frameborder="0"
           sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
       </div>
@@ -184,15 +220,15 @@
   <!-- Download Section -->
   <section id="download" class="lazyload">
     <div class="wow animate__animated animate__bounceInUp">
-      <h1>Tải CrystalGem ngay</h1>
-      <h1>v1.9.0</h1>
+      <h2>Tải CrystalGem ngay</h2>
+      <h2>v1.9.1</h2>
     </div>
     <hr class="wow animate__animated animate__bounceInUp" />
     <div class="row downlist">
       <!-- First download Link -->
       <div class="col-md downblock wow animate__animated animate__bounceInUp">
-        <h1 class="mb-5">Phiên bản Android</h1>
-        <a href="https://github.com/RageOfFire/CrystalGem/releases/download/v1.9.0/CrystalGem.v1.9.0.apk"
+         <h3 class="mb-5">Phiên bản Android</h3>
+        <a href="https://github.com/RageOfFire/CrystalGem/releases/download/v1.9.1/CrystalGem.v1.9.1.apk"
           target="_blank">
           <div class="download-icon">
             <i class="fab fa-android fa-7x"></i>
@@ -207,8 +243,8 @@
 
       <!-- Second download Link -->
       <div class="col-md downblock wow animate__animated animate__bounceInUp">
-        <h1 class="mb-5">Phiên bản Window</h1>
-        <a href="https://github.com/RageOfFire/CrystalGem/releases/download/v1.9.0/CrystalGem.v1.9.0.zip"
+         <h3 class="mb-5">Phiên bản Windows</h3>
+        <a href="https://github.com/RageOfFire/CrystalGem/releases/download/v1.9.1/CrystalGem.v1.9.1.zip"
           target="_blank">
           <div class="download-icon">
             <i class="fab fa-windows fa-7x"></i>
@@ -229,23 +265,14 @@
       </h4>
     </a>
     <hr class="mb-5 mt-5 wow animate__animated animate__bounceInUp" />
-    <div class="wow animate__animated animate__bounceInUp">
-      <h3 class="mb-5 itchio">Itch.io</h3>
-      <iframe frameborder="0" src="https://itch.io/embed/1826661?dark=true" width="552" height="167"><a
-          href="https://rageoffire.itch.io/crystalgem">CrystalGem by RageOfFire</a></iframe>
-      <iframe frameborder="0"
-        src="https://itch.io/embed/1887171?bg_color=222222&amp;fg_color=eeeeee&amp;border_color=363636" width="552"
-        height="167"><a href="https://rageoffire.itch.io/crystalgem-2">CrystalGem 2 by RageOfFire</a></iframe>
-      <iframe frameborder="0" src="https://itch.io/embed/2061864?dark=true" width="552" height="167"><a
-          href="https://rageoffire.itch.io/crystal-gem-world">Crystal Gem World by RageOfFire</a></iframe>
-    </div>
+
   </section>
   <!-- End download Section -->
   <!-- Start Second Banner -->
   <section id="banner" class="parallax lazyload">
     <div class="container">
       <div class="embed-responsive embed-responsive-16by9">
-        <iframe src="https://discord.com/widget?id=752171524919918672&theme=dark" allowtransparency="true"
+        <iframe src="https://discord.com/widget?id=752171524919918672&theme=dark" loading="lazy" allowtransparency="true"
           frameborder="0"
           sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts"></iframe>
       </div>
@@ -253,7 +280,7 @@
   </section>
   <!-- Versions Section -->
   <div class="update lazyload" id="update">
-    <h1 class="wow animate__animated animate__bounceInDown">Các phiên bản</h1>
+    <h2 class="wow animate__animated animate__bounceInDown">Các phiên bản</h2>
     <hr class="wow animate__animated animate__bounceInDown" />
   </div>
   <section class="update lazyload">
@@ -312,8 +339,10 @@
       document.getElementById(id).scrollIntoView();
     }
   </script>
-  <!-- Wow setup -->
-  <script>
+
+   <!-- Wow setup -->
+   <script>
+
     wow = new WOW({
       boxClass: "wow",
       animateClass: "animated",
